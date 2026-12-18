@@ -1,0 +1,34 @@
+# Ignore everything by default
+*
+
+# Allow directory traversal
+!*/
+
+# C/C++ source code
+!*.c
+!*.h
+!*.cpp
+!*.hpp
+
+# Python and shell scripts
+!*.py
+!*.sh
+
+# Build configuration
+!Makefile
+!makefile
+!CMakeLists.txt
+
+# Markdown documentation
+!*.md
+
+# Git configuration and directory placeholders
+!.gitignore
+!.gitkeep
+
+# Ignore temporary and environment directories
+__pycache__/
+.venv/
+venv/
+.vscode/
+.idea/
